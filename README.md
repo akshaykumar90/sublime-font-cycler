@@ -21,64 +21,64 @@ You can specify just a font name or an object with the properties `font_face`, `
 
 ```JSON
 {
-    "fonts_list":
-        [
-            "Andale Mono",
-            "Consolas",
-            "Courier",
-            "Courier New",
-            "Envy Code R",
-            "Inconsolata",
-            "Lucida Console",
-            "Menlo",
-            "Meslo LG S",
-            "Meslo LG M",
-            "Meslo LG L",
-            "Monaco",
-            "ProFontX",
-            "Source Code Pro",
-            "Ubuntu Mono"
-        ]
+  "fonts_list":
+    [
+      "Andale Mono",
+      "Consolas",
+      "Courier",
+      "Courier New",
+      "Envy Code R",
+      "Inconsolata",
+      "Lucida Console",
+      "Menlo",
+      "Meslo LG S",
+      "Meslo LG M",
+      "Meslo LG L",
+      "Monaco",
+      "ProFontX",
+      "Source Code Pro",
+      "Ubuntu Mono"
+    ]
 }
 ```
 
 ```JSON
 {
-    "fonts_list":
-    [
-        {
-            "font_face": "JetBrains Mono",
-            "font_size": 12,
-            "line_padding_bottom": 1,
-            "line_padding_top": 1,
-            "word_wrap": "auto",
-            "wrap_width": 80
-        },
-        {
-            "font_face": "Georgia",
-            "font_size": 15,
-            "line_padding_bottom": 3,
-            "line_padding_top": 3,
-            "word_wrap": true,
-            "wrap_width": 50
-        }, 
-        {
-            "font_face": "Verdana",
-            "font_size": 12,
-            "line_padding_bottom": 3,
-            "line_padding_top": 3,
-            "word_wrap": true,
-            "wrap_width": 50
-        },
-        {
-            "font_face": "Roboto",
-            "font_size": 13,
-            "line_padding_bottom": 2,
-            "line_padding_top": 2,
-            "word_wrap": true,
-            "wrap_width": 50
-        }
-    ]
+  "fonts_list":
+  [
+    {
+      "font_face": "JetBrains Mono",
+      "font_size": 12,
+      "line_padding_bottom": 1,
+      "line_padding_top": 1,
+      "word_wrap": "auto",
+      "wrap_width": 80
+    },
+    {
+      "font_face": "Georgia",
+      "font_size": 15,
+      "line_padding_bottom": 3,
+      "line_padding_top": 3,
+      "word_wrap": true,
+      "wrap_width": 50
+    }, 
+    {
+      "font_face": "Verdana",
+      "font_size": 12,
+      "line_padding_bottom": 3,
+      "line_padding_top": 3,
+      "word_wrap": true,
+      "wrap_width": 50
+    },
+    {
+      "font_face": "Roboto",
+      "font_size": 13,
+      "line_padding_bottom": 2,
+      "line_padding_top": 2,
+      "word_wrap": true,
+      "wrap_width": 50
+    }
+  ]
 }
 ```
 
@@ -86,20 +86,20 @@ Or even a mixed approach:
 
 ```JSON
 {
-    "fonts_list":
-    [
-        "Consolas",
-        {
-            "font_face": "Courier",
-            "font_size": 12
-        },
-        {
-            "font_face": "Menlo",
-            "font_size": 10,
-            "line_padding_bottom": 1,
-            "line_padding_top": 0
-        }
-    ]
+  "fonts_list":
+  [
+    "Consolas",
+    {
+      "font_face": "Courier",
+      "font_size": 12
+    },
+    {
+      "font_face": "Menlo",
+      "font_size": 10,
+      "line_padding_bottom": 1,
+      "line_padding_top": 0
+    }
+  ]
 }
 ```
 
