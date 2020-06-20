@@ -17,52 +17,54 @@ You can cycle through the fonts by pressing the `F10` key, and cycle backwards w
 
 You need to set the `fonts_list` key in the `Preferences.sublime-settings` file to a list of fonts you want to cycle within. The fonts need to be **pre-installed** on the system.
 
-You can specify just a font name or an object with the properties `font_face`, `font_size`, `line_padding_bottom` and `line_padding_top`. `font_face` is a required property on the object.
+You can specify just a font name or an object with the properties `font_face`, `font_size`, `line_padding_bottom`, `line_padding_top`, `word_wrap` and `wrap_width`. `font_face` is a required property on the object.
 
 ```JSON
 {
-  "fonts_list":
-    [
-      "Andale Mono",
-      "Consolas",
-      "Courier",
-      "Courier New",
-      "Envy Code R",
-      "Inconsolata",
-      "Lucida Console",
-      "Menlo",
-      "Meslo LG S",
-      "Meslo LG M",
-      "Meslo LG L",
-      "Monaco",
-      "ProFontX",
-      "Source Code Pro",
-      "Ubuntu Mono"
-    ]
+	"fonts_list":
+		[
+			"Andale Mono",
+			"Consolas",
+			"Courier",
+			"Courier New",
+			"Envy Code R",
+			"Inconsolata",
+			"Lucida Console",
+			"Menlo",
+			"Meslo LG S",
+			"Meslo LG M",
+			"Meslo LG L",
+			"Monaco",
+			"ProFontX",
+			"Source Code Pro",
+			"Ubuntu Mono"
+		]
 }
 ```
 
 ```JSON
 {
-  "fonts_list":
-  [
-    {
-      "font_face": "Consolas",
-      "font_size": 9,
-      "line_padding_bottom": 1,
-      "line_padding_top": 0
-    },
-    {
-      "font_face": "Courier",
-      "font_size": 12
-    },
-    {
-      "font_face": "Menlo",
-      "font_size": 10,
-      "line_padding_bottom": 1,
-      "line_padding_top": 0
-    }
-  ]
+	"fonts_list":
+	[
+		{
+			"font_face": "Consolas",
+			"font_size": 9,
+			"line_padding_bottom": 1,
+			"line_padding_top": 0
+		},
+		{
+			"font_face": "Courier",
+			"font_size": 12
+		},
+		{
+			"font_face": "Verdana",
+			"font_size": 12,
+			"line_padding_bottom": 3,
+			"line_padding_top": 3,
+			"word_wrap": true,
+			"wrap_width": 50,
+		}
+	]
 }
 ```
 
@@ -70,20 +72,20 @@ Or even a mixed approach:
 
 ```JSON
 {
-  "fonts_list":
-  [
-    "Consolas",
-    {
-      "font_face": "Courier",
-      "font_size": 12
-    },
-    {
-      "font_face": "Menlo",
-      "font_size": 10,
-      "line_padding_bottom": 1,
-      "line_padding_top": 0
-    }
-  ]
+	"fonts_list":
+	[
+		"Consolas",
+		{
+			"font_face": "Courier",
+			"font_size": 12
+		},
+		{
+			"font_face": "Menlo",
+			"font_size": 10,
+			"line_padding_bottom": 1,
+			"line_padding_top": 0
+		}
+	]
 }
 ```
 
