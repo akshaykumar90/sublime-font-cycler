@@ -18,7 +18,7 @@ def cycle_font(backward=False):
 
     fonts_list = []
     position_by_key = {}
-    for pos, item in enumerate(settings_fonts_list):
+    for item in settings_fonts_list:
         try:
             if isinstance(item, basestring):
                 item = {
@@ -30,11 +30,15 @@ def cycle_font(backward=False):
                     'font_face': item,
                 }
                 
-        if 'font_face' in item:
+        if isinstance(item, dict) and 'font_face' in item:
+            pos = len(fonts_list)
             fonts_list.append(item)
             key = (item['font_face'], item.get('font_size', ANY_FONT_SIZE))
             key_any = (item['font_face'], ANY_FONT_SIZE)
             position_by_key[key_any] = position_by_key[key] = pos
+
+    if not fonts_list:
+        return
 
     delta = -1 if backward else 1
     current_font_face = settings.get('font_face')
